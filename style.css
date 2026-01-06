@@ -1,0 +1,121 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: radial-gradient(circle at top, #3f7f74, #1f4f46);
+  font-family: Arial, sans-serif;
+  color: #e8f4f1;
+}
+
+.nav {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  font-size: 12px;
+}
+
+.nav .active {
+  background: #1f4f46;
+  padding: 6px 14px;
+  border-radius: 20px;
+}
+
+.page {
+  max-width: 520px;
+  margin: auto;
+  padding: 20px;
+}
+
+.pill {
+  background: #1f4f46;
+  padding: 10px 20px;
+  border-radius: 30px;
+  display: inline-block;
+  font-size: 12px;
+}
+
+.main-pill {
+  margin: 20px auto;
+  display: block;
+  width: fit-content;
+}
+
+.small {
+  background: #e8f4f1;
+  color: #1f4f46;
+  font-weight: bold;
+}
+.search {
+  background: rgba(255,255,255,0.2);
+  padding: 12px 16px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.icon {
+  background: #e8f4f1;
+  color: #1f4f46;
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+.fog-card {
+  background: rgba(255,255,255,0.08);
+  padding: 16px;
+  border-radius: 18px;
+  margin-bottom: 20px;
+}
+
+.inner-card {
+  background: rgba(255,255,255,0.85);
+  color: #1f4f46;
+  padding: 24px;
+  border-radius: 14px;
+  backdrop-filter: blur(6px);
+}
+
+.inner-card h1 {
+  text-align: center;
+  letter-spacing: 3px;
+  margin-bottom: 14px;
+}
+
+.inner-card p {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.quote-card {
+  background: rgba(255,255,255,0.08);
+  padding: 20px;
+  border-radius: 18px;
+  position: relative;
+}
+
+.quote {
+  font-size: 13px;
+  margin: 20px 0;
+  line-height: 1.6;
+}
+
+.author {
+  font-size: 11px;
+  opacity: 0.8;
+}
+
+.date {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: #e8f4f1;
+  color: #1f4f46;
+  padding: 8px 10px;
+  border-radius: 10px;
+  font-size: 12px;
+  text-align: center;
+}
